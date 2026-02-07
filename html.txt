@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first eaxample of HTML</title>
+</head>
+
+<body bgcolor="pink">
+    My KINGDOM
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first eaxample of HTML</title>
+</head>
+
+<body>
+    <h1>This is H1 tag</h1>
+    <h2>This is H2 tag</h2>
+    <h3>This is H3 tag</h3>
+    <h4>This is H4 tag</h4>
+    <h5>This is H5 tag</h5>
+    <h6>This is H6 tag</h6>
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first eaxample of HTML</title>
+</head>
+
+<>
+    <h2>Example of Formatted tags</h2>
+    <p>This is <b> Bold </b>tag. </p>
+    <p>This is <i> Italik </i>tag. </p>
+    <p>This is <u> underline </u>tag. </p>
+
+    <p>This tag represent the <strong>important text</strong>tag.</p>
+    <p>This tag is used to <em>stress emphasis </em>tag.</p>
+    <p>This is <small>Small</small>tag.</p>
+    <p>This is sup tag:(x+y)<sup>2</sup>=x <sup>2</sup>+y<sup>2</sup>+2xy</p>
+    <p>This is sub tag:C<sub>6</sub>H<sub>6</sub></p>
+    <p>This is <strike>strike</strike>tag.</p>
+    <p>This is <mark>Mark</mark>tag.</p>
+    <p>If you will do<del>hardwork</del><ins>smart work</ins> then you will get success easily</p>
+    </body>
+
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first eaxample of HTML</title>
+</head>
+
+<body>
+    <p>This is sample paragraph</p>
+    <img src="sweetyimage.jpeg" height="200" width="200" alt="this is sweety image">
+    <img src="sweetimage.jpeg" height="200" width="200" alt="file is not existing">
+
+</body>
+
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<body bgcolor="pink">
+    <a href="https://www.google.com">Visit Google.com!</a><br><br>
+    <a href="heading.html">Click here to open head.html</a><br><br>
+    <a href="heading.html"><img src="sweetyimage.jpeg" width="400" height="400" </a>
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first example of HTML</title>
+</head>
+
+<body bgcolor="pink">
+    <ol type="A" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+    <ol type="1" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+</body>
+
+</html>
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>This is the first example of HTML</title>
+</head>
+
+<body bgcolor="pink">
+    <ul type="disc">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ul>
+    <ul type="circle">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ul>
+    <ul type="square">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ul>
+    <ul type="none">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ul>
+    <ol type="a" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+    <ol type="A" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+    <ol type="I" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+    <ol type="i" start="1">
+        <li>India</li>
+        <li>America</li>
+        <li>Japan</li>
+        <li>Pakistan</li>
+        <li>China</li>
+        <li>Srilanka</li>
+    </ol>
+    <dl>Start of the list</dl>
+    <dt>noun</dt>
+    <dd>noun is a name,place,thing</dd>
+    <style>
+        h2 {
+            color: red
+        }
+
+        p {
+            color: blue
+        }
+    </style>
+    <h2>DESCRIPTION</h2>
+    <p>I am a <del>good</del> girl</p>
+    <p id="demo"></p>
+    <script>document.getElementById("demo").innerHTML = "Using inner html script tag for a purpose.Explore and 
+    <script>document.getElementById("demo").innerHTML = "Welcome to my Website"</script>
+    <button onclick="showMessage()">Click me</button>
+    <script>
+        function showMessage() {
+            alert("Hello Akshara 👋");
+        }
+    </script>
+</body>
+
+</html>
